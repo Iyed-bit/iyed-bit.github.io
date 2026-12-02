@@ -1,37 +1,91 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Iyed Ben Romdhane — Frontend Developer">
-<title>Iyed Ben Romdhane — Frontend Developer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f4f2ed;--ink:#191b19;--muted:#686b64;--line:#d9d7cf;--accent:#d65b37;--card:#ebe9e2;--green:#c9d8c3}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
-header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:-.06em;font-size:22px}.brand span,h1 em{color:var(--accent)}nav{display:flex;gap:28px;font-size:12px;font-weight:700;color:var(--muted)}nav a:hover{color:var(--accent)}.status,.eyebrow,.label,.count,.meta,.chip,.project-num,.date,footer{font:11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em}.status{color:#41633f}.dot{display:inline-block;width:7px;height:7px;background:#6c9a61;border-radius:50%;margin-right:8px}
-.hero{padding:100px 0 85px;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:end}.eyebrow,.label{color:var(--accent)}h1{font-size:clamp(52px,8vw,100px);line-height:.98;letter-spacing:-.085em;margin:22px 0 28px;font-weight:800}.intro{font-size:17px;line-height:1.75;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}.btn{display:inline-flex;gap:12px;padding:15px 19px;border:1px solid var(--ink);font-size:12px;font-weight:800;transition:.2s}.btn.primary{background:var(--ink);color:white}.btn:hover{transform:translateY(-3px)}.side{border-left:1px solid var(--line);padding:12px 0 4px 28px}.monogram{width:92px;height:92px;border-radius:50%;background:var(--green);display:grid;place-items:center;font-size:31px;font-weight:800;margin-bottom:25px}.side p{font-size:13px;line-height:1.8;color:var(--muted);max-width:240px}.side strong{color:var(--ink)}.meta{display:flex;gap:24px;color:var(--muted);font-size:10px;margin-top:24px}
-section{padding:72px 0;border-top:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:32px}h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.07em;margin:0}.count{color:var(--muted)}.grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px}.lead{font-size:23px;line-height:1.5;letter-spacing:-.04em;font-weight:700;max-width:350px}.copy{font-size:15px;line-height:1.9;color:var(--muted)}.copy p{margin:0 0 15px}.skills,.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.chip{border:1px solid var(--line);padding:9px 12px;color:#55584f;font-size:10px}
-.projects{display:grid;grid-template-columns:1fr 1fr;gap:16px}.project{background:var(--card);padding:27px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}.project:hover{transform:translateY(-4px);background:#e5e2d9}.project-top{display:flex;justify-content:space-between}.project-num{color:var(--muted)}.arrow{font-size:20px;color:var(--accent)}h3{font-size:27px;letter-spacing:-.06em;margin:30px 0 8px}.project p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}.tags span{font:9px 'DM Mono',monospace;text-transform:uppercase;background:var(--bg);padding:6px 8px;color:#66695f}
-.role{border-top:1px solid var(--line);padding:22px 0;display:grid;grid-template-columns:1fr auto;gap:12px}.role h3{font-size:19px;margin:0 0 5px}.role p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}.date{color:var(--muted);white-space:nowrap;font-size:10px}
-.contact{background:var(--ink);color:var(--bg);padding:60px 7%;display:grid;grid-template-columns:1fr auto;align-items:end;gap:28px}.contact .label{color:#e88a6d}.contact h2{font-size:clamp(40px,6vw,72px);max-width:700px;margin:17px 0}.contact p{color:#b8b9b2;font-size:14px;line-height:1.8;max-width:510px}.contact .btn{border-color:var(--bg);white-space:nowrap}.contact .btn:hover{background:var(--bg);color:var(--ink)}footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px}footer a:hover{color:var(--accent)}
-@media(max-width:760px){.wrap{width:calc(100% - 34px)}header{height:68px}nav{gap:14px}nav a:nth-child(2),.status{display:none}.hero{padding:70px 0 55px;grid-template-columns:1fr;gap:32px}.side{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;display:flex;gap:20px;align-items:center}.monogram{width:68px;height:68px;font-size:24px;margin:0;flex:none}.grid{grid-template-columns:1fr;gap:18px}.projects{grid-template-columns:1fr}.contact{grid-template-columns:1fr;padding:40px 24px}section{padding:55px 0}.head{margin-bottom:24px}footer{flex-direction:column}}
-</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Iyed Ben Romdhane — Work archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<header class="wrap"><a class="brand" href="#">iyed<span>.</span></a><nav><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav><div class="status"><i class="dot"></i>Open to opportunities</div></header>
-<main>
-<div class="wrap hero"><div><div class="eyebrow">Frontend developer · Chemnitz, Germany</div><h1>I build digital<br>things with <em>purpose.</em></h1><p class="intro">I'm Iyed — a frontend developer focused on React, TypeScript and React Native. I turn ideas into clear, useful experiences, with an eye for the people using them.</p><div class="actions"><a class="btn primary" href="#work">Explore my work ↘</a><a class="btn" href="https://github.com/Iyed-bit" target="_blank" rel="noreferrer">GitHub profile ↗</a></div></div><aside class="side"><div class="monogram">IB</div><div><div class="label">A little about me</div><p><strong>Engineer by craft. Product thinker by instinct.</strong><br>I care about the why behind every feature — not just getting it shipped.</p><div class="meta"><span>React / TS</span><span>Web + Mobile</span></div></div></aside></div>
-<section id="about"><div class="wrap"><div class="head"><h2>More than code.</h2><span class="count">01 / ABOUT</span></div><div class="grid"><p class="lead">Good software starts with understanding the person on the other side of the screen.</p><div class="copy"><p>My experience spans web and mobile development, especially products where thoughtful interfaces meet useful technology. At Incloud Technologies Solutions, I contributed to NerdyBee, an AI-powered learning platform, working across its web and mobile applications.</p><p>I enjoy looking beyond the ticket: understanding user friction, spotting what is missing, and exploring features that make a product more valuable. I bring that product-minded approach together with practical frontend engineering.</p><div class="skills"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">Next.js</span><span class="chip">Zustand</span><span class="chip">REST APIs</span><span class="chip">Vite</span><span class="chip">Mantine</span><span class="chip">Node.js</span></div></div></div></div></section>
-<section id="work"><div class="wrap"><div class="head"><h2>Selected work.</h2><span class="count">02 / PROJECTS</span></div><div class="projects">
-<article class="project"><div class="project-top"><span class="project-num">01 — LEARNING / AI</span><span class="arrow">↗</span></div><div><h3>NerdyBee</h3><p>An AI-powered learning platform. Contributed to web and mobile experiences, including OCR-based content extraction, interactive flashcards and multilingual features.</p><div class="tags"><span>React</span><span>TypeScript</span><span>React Native</span><span>Expo</span></div></div></article>
-<article class="project"><div class="project-top"><span class="project-num">02 — MOBILE / EDUCATION</span><span class="arrow">↗</span></div><div><h3>Quizbee</h3><p>A mobile learning experience built around quizzes and study workflows, with OCR, flashcards, themes and multilingual support.</p><div class="tags"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>Go API</span></div></div></article>
-<article class="project"><div class="project-top"><span class="project-num">03 — AI / PRODUCT</span><span class="arrow">↗</span></div><div><h3>Teacher.AI</h3><p>An exploration of AI-assisted learning and teaching, focused on making educational support more accessible and practical.</p><div class="tags"><span>React</span><span>TypeScript</span><span>AI integration</span></div></div></article>
-<article class="project"><div class="project-top"><span class="project-num">04 — PRODUCTIVITY</span><span class="arrow">↗</span></div><div><h3>Goal Planner</h3><p>A planning concept designed to help people organize goals and turn intentions into manageable steps.</p><div class="tags"><span>Frontend</span><span>Product thinking</span></div></div></article>
-</div></div></section>
-<section id="experience"><div class="wrap"><div class="head"><h2>Where I've built.</h2><span class="count">03 / EXPERIENCE</span></div><div class="grid"><p class="lead">Small teams, real products, and work that reaches actual users.</p><div><div class="role"><div><h3>Frontend Developer</h3><p>Incloud Technologies Solutions<br>Contributed to AI-powered learning products across web and mobile, building user-facing features with React, TypeScript and React Native.</p></div><span class="date">2024 — 2025</span></div><div class="role"><div><h3>M.Sc. Automotive Software Engineering</h3><p>TU Chemnitz<br>Graduate studies with a software engineering focus.</p></div><span class="date">2026 — NOW</span></div></div></div></div></section>
-<section id="contact" style="border:0;padding-top:20px"><div class="wrap contact"><div><div class="label">Have a good challenge?</div><h2>Let's make something useful.</h2><p>I'm interested in frontend and mobile opportunities where thoughtful engineering, initiative and product impact matter.</p></div><a class="btn" href="https://github.com/Iyed-bit" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div></section>
-</main>
-<footer class="wrap"><span>© <span id="year"></span> Iyed Ben Romdhane</span><span>Designed & built with care</span><a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+    <section class="landing" id="home"><canvas id="art" aria-hidden="true"></canvas>
+        <nav><a href="#home">iyed-bit / personal space</a><a href="https://github.com/Iyed-bit" target="_blank"
+                rel="noopener">GitHub ↗</a></nav>
+        <div class="intro">
+            <div class="note">A LITTLE CORNER OF THE INTERNET</div>
+            <h2>Hey, I'm<br><em>Iyed.</em></h2>
+            <p>I like making things for the web, the phone, and everything in between. Here's a little of what I've been
+                working on.</p>
+        </div>
+        <div class="bottom"><span>DEVELOPER · CURRENTLY IN GERMANY</span><a class="enter" href="#workspace">Explore my
+                work ↓</a></div>
+    </section>
+    <div class="shell">
+        <aside class="index">
+            <div class="identity">
+                <div class="mark" aria-hidden="true">ib.</div>
+                <div><strong>Iyed Ben<br>Romdhane</strong><span class="micro muted">Developer / Germany</span></div>
+            </div>
+            <div class="index-label micro"><span>Work archive</span><span>06 files</span></div>
+            <nav class="entries" id="entries" aria-label="Projects"></nav>
+            <div class="index-bottom"><button id="aboutBtn">About the developer ↗</button><a
+                    href="https://github.com/Iyed-bit" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span
+                    class="micro muted">Independent portfolio / 2026</span></div>
+        </aside>
+        <main class="workspace" id="workspace">
+            <div class="topline micro"><span id="breadcrumb">Archive / NerdyBee</span><span class="status">Available for
+                    work</span></div>
+            <div class="heading">
+                <div>
+                    <div class="micro muted" id="category"></div>
+                    <h1 id="title"></h1>
+                </div>
+                <div class="heading-actions">
+                    <div class="stamp" id="stamp"></div><a class="project-link" id="projectLink" target="_blank"
+                        rel="noopener noreferrer" hidden>Open project ↗</a>
+                </div>
+            </div>
+            <div class="stage" id="stage">
+                <div class="empty" id="empty"><strong>Preview unavailable</strong><span class="micro"
+                        id="missing"></span></div><img id="mainImage" hidden alt=""><button class="stage-control prev"
+                    id="prev" aria-label="Previous screenshot">←</button><button class="stage-control next" id="next"
+                    aria-label="Next screenshot">→</button><span class="stage-label micro" id="shotLabel"></span>
+            </div>
+            <div class="filmbar" id="filmbar" aria-label="Screenshot selection"></div>
+            <div class="notes">
+                <div><span class="micro muted">Field notes / 01</span>
+                    <p id="description"></p>
+                </div>
+                <dl class="spec">
+                    <dt>Medium</dt>
+                    <dd id="medium"></dd>
+                    <dt>Tools</dt>
+                    <dd id="tools"></dd>
+                    <dt>Collection</dt>
+                    <dd id="collection"></dd>
+                </dl>
+            </div>
+        </main>
+    </div>
+    <dialog class="about" id="about"><button class="close" aria-label="Close about">×</button>
+        <div class="micro muted">Archive / author</div>
+        <h2>Iyed Ben Romdhane</h2>
+        <p>Frontend developer working across web, mobile and browser extensions. Currently studying Automotive Software
+            Engineering at TU Chemnitz.</p>
+        <p>Interested in building useful interfaces, especially for AI and learning tools.</p><a class="project-link"
+            href="https://github.com/Iyed-bit" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </dialog>
+    <dialog class="zoom" id="zoom"><button class="close" aria-label="Close screenshot">×</button><img id="zoomImage"
+            alt=""></dialog>
+    <script src="projects.js"></script>
+    <script src="gallery.js"></script>
+    <script src="animation.js"></script>
+</body>
+
+</html>
