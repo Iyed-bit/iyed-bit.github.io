@@ -1,91 +1,579 @@
+
 <!doctype html>
 <html lang="en">
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <title>Iyed Ben Romdhane — Work archive</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
+        rel="stylesheet"
+    >
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <section class="landing" id="home"><canvas id="art" aria-hidden="true"></canvas>
-        <nav><a href="#home">iyed-bit / personal space</a><a href="https://github.com/Iyed-bit" target="_blank"
-                rel="noopener">GitHub ↗</a></nav>
+
+    <section class="landing" id="home">
+
+        <canvas id="art" aria-hidden="true"></canvas>
+
+        <nav>
+            <a href="#home">iyed-bit / personal space</a>
+
+            <a
+                href="https://github.com/Iyed-bit"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                GitHub ↗
+            </a>
+        </nav>
+
         <div class="intro">
-            <div class="note">A LITTLE CORNER OF THE INTERNET</div>
-            <h2>Hey, I'm<br><em>Iyed.</em></h2>
-            <p>I like making things for the web, the phone, and everything in between. Here's a little of what I've been
-                working on.</p>
-        </div>
-        <div class="bottom"><span>DEVELOPER · CURRENTLY IN GERMANY</span><a class="enter" href="#workspace">Explore my
-                work ↓</a></div>
-    </section>
-    <div class="shell">
-        <aside class="index">
-            <div class="identity">
-                <div class="mark" aria-hidden="true">ib.</div>
-                <div><strong>Iyed Ben<br>Romdhane</strong><span class="micro muted">Developer / Germany</span></div>
+            <div class="note">
+                A LITTLE CORNER OF THE INTERNET
             </div>
-            <div class="index-label micro"><span>Work archive</span><span>06 files</span></div>
-            <nav class="entries" id="entries" aria-label="Projects"></nav>
-            <div class="index-bottom"><button id="aboutBtn">About the developer ↗</button><a
-                    href="https://github.com/Iyed-bit" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span
-                    class="micro muted">Independent portfolio / 2026</span></div>
+
+            <h2>Hey, I'm<br><em>Iyed.</em></h2>
+
+            <p>
+                I like building things, exploring technology
+                and turning ideas into software. Here's a little
+                of what I've been working on.
+            </p>
+
+            <button class="discover-btn" id="heroAboutBtn">
+                More about me ↗
+            </button>
+        </div>
+
+        <div class="bottom">
+            <span>SOFTWARE DEVELOPER · CURRENTLY IN GERMANY</span>
+
+            <a class="enter" href="#workspace">
+                Explore my work ↓
+            </a>
+        </div>
+
+    </section>
+
+    <div class="shell">
+
+        <aside class="index">
+
+            <div class="identity">
+
+                <button
+                    class="profile-button"
+                    id="profileBtn"
+                    aria-label="About me"
+                >
+                    <img
+                        src="images/face.png"
+                        class="profile-picture"
+                        alt="Iyed Ben Romdhane"
+                    >
+                </button>
+
+                <div>
+                    <strong>Iyed Ben<br>Romdhane</strong>
+
+                    <span class="micro muted">
+                        Software Developer / Germany
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="index-label micro">
+                <span>Work archive</span>
+                <span>06 files</span>
+            </div>
+
+            <nav
+                class="entries"
+                id="entries"
+                aria-label="Projects"
+            ></nav>
+
+            <button class="sidebar-about" id="aboutBtn">
+                <span>About me</span>
+                <span>↗</span>
+            </button>
+
         </aside>
+
         <main class="workspace" id="workspace">
-            <div class="topline micro"><span id="breadcrumb">Archive / NerdyBee</span><span class="status">Available for
-                    work</span></div>
+
+            <div class="topline micro">
+                <span id="breadcrumb">Archive / NerdyBee</span>
+                <span class="status">Available for work</span>
+            </div>
+
             <div class="heading">
+
                 <div>
                     <div class="micro muted" id="category"></div>
                     <h1 id="title"></h1>
                 </div>
+
                 <div class="heading-actions">
-                    <div class="stamp" id="stamp"></div><a class="project-link" id="projectLink" target="_blank"
-                        rel="noopener noreferrer" hidden>Open project ↗</a>
+                    <div class="stamp" id="stamp"></div>
+
+                    <a
+                        class="project-link"
+                        id="projectLink"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        hidden
+                    >
+                        Open project ↗
+                    </a>
                 </div>
+
             </div>
+
             <div class="stage" id="stage">
-                <div class="empty" id="empty"><strong>Preview unavailable</strong><span class="micro"
-                        id="missing"></span></div><img id="mainImage" hidden alt=""><button class="stage-control prev"
-                    id="prev" aria-label="Previous screenshot">←</button><button class="stage-control next" id="next"
-                    aria-label="Next screenshot">→</button><span class="stage-label micro" id="shotLabel"></span>
+
+                <div class="empty" id="empty">
+                    <strong>Preview unavailable</strong>
+                    <span class="micro" id="missing"></span>
+                </div>
+
+                <img id="mainImage" hidden alt="">
+
+                <button
+                    class="stage-control prev"
+                    id="prev"
+                    aria-label="Previous screenshot"
+                >
+                    ←
+                </button>
+
+                <button
+                    class="stage-control next"
+                    id="next"
+                    aria-label="Next screenshot"
+                >
+                    →
+                </button>
+
+                <span
+                    class="stage-label micro"
+                    id="shotLabel"
+                ></span>
+
             </div>
-            <div class="filmbar" id="filmbar" aria-label="Screenshot selection"></div>
+
+            <div
+                class="filmbar"
+                id="filmbar"
+                aria-label="Screenshot selection"
+            ></div>
+
             <div class="notes">
-                <div><span class="micro muted">Field notes / 01</span>
+
+                <div>
+                    <span class="micro muted">
+                        Project overview
+                    </span>
+
                     <p id="description"></p>
                 </div>
+
                 <dl class="spec">
                     <dt>Medium</dt>
                     <dd id="medium"></dd>
+
                     <dt>Tools</dt>
                     <dd id="tools"></dd>
+
                     <dt>Collection</dt>
                     <dd id="collection"></dd>
                 </dl>
+
             </div>
+
         </main>
+
     </div>
-    <dialog class="about" id="about"><button class="close" aria-label="Close about">×</button>
-        <div class="micro muted">Archive / author</div>
-        <h2>Iyed Ben Romdhane</h2>
-        <p>Frontend developer working across web, mobile and browser extensions. Currently studying Automotive Software
-            Engineering at TU Chemnitz.</p>
-        <p>Interested in building useful interfaces, especially for AI and learning tools.</p><a class="project-link"
-            href="https://github.com/Iyed-bit" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+    <dialog
+        class="about"
+        id="about"
+        aria-labelledby="aboutTitle"
+    >
+
+        <div class="about-container">
+
+            <header class="about-header">
+
+                <span class="micro muted">
+                    ARCHIVE / BEHIND THE WORK
+                </span>
+
+                <button
+                    class="close"
+                    aria-label="Close about"
+                >
+                    ×
+                </button>
+
+            </header>
+
+            <div class="about-hero">
+
+                <div class="about-portrait">
+
+                    <div class="portrait-container">
+
+                        <img
+                            src="images/body.jpg"
+                            alt="Iyed Ben Romdhane"
+                            class="full-body-picture"
+                        >
+
+                    </div>
+
+                    <div class="portrait-caption">
+                        <span>01 / THE DEVELOPER</span>
+                        <span>Germany · 2026</span>
+                    </div>
+
+                </div>
+
+                <div class="about-introduction">
+
+                    <span class="about-eyebrow">
+                        A LITTLE MORE ABOUT ME
+                    </span>
+
+                    <h2 id="aboutTitle">
+                        Beyond<br><em>the code.</em>
+                    </h2>
+
+                    <h3>Iyed Ben Romdhane</h3>
+
+                    <span class="about-role">
+                        Software Developer · Master's Student
+                    </span>
+
+                    <p>
+                        I'm a software developer with a background
+                        in computer engineering, currently
+                        pursuing a Master's in Automotive Software
+                        Engineering at Technische Universität
+                        Chemnitz, Germany.
+                    </p>
+
+                    <p>
+                        My work spans web and mobile development,
+                        backend systems, machine learning and
+                        embedded systems. I enjoy exploring
+                        different technologies and turning ideas
+                        into practical software.
+                    </p>
+
+                    <div class="about-links">
+
+                        <a
+                            href="https://github.com/Iyed-bit"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            GitHub ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div
+                class="about-tabs"
+                role="tablist"
+                aria-label="About me sections"
+            >
+
+                <button
+                    class="about-tab active"
+                    id="tab-background"
+                    data-tab="background"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="background"
+                >
+                    01 / Background
+                </button>
+
+                <button
+                    class="about-tab"
+                    id="tab-education"
+                    data-tab="education"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="education"
+                >
+                    02 / Education
+                </button>
+
+                <button
+                    class="about-tab"
+                    id="tab-skills"
+                    data-tab="skills"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="skills"
+                >
+                    03 / Technical skills
+                </button>
+
+            </div>
+
+            <div class="about-content">
+
+                <section
+                    class="about-panel"
+                    id="background"
+                    role="tabpanel"
+                    aria-labelledby="tab-background"
+                >
+
+                    <h3>Curiosity drives my work.</h3>
+
+                    <p>
+                        My interest in technology goes beyond a
+                        single programming language or development
+                        field. I enjoy understanding how systems
+                        work, solving technical challenges and
+                        building applications from the ground up.
+                    </p>
+
+                    <p>
+                        Throughout my academic and personal projects,
+                        I've worked on AI-powered educational
+                        platforms, mobile applications, browser
+                        extensions, backend services, computer
+                        vision experiments and embedded systems
+                        prototypes.
+                    </p>
+
+                    <p>
+                        I'm particularly interested in the
+                        intersection of software engineering,
+                        artificial intelligence and user experience.
+                    </p>
+
+                    <div class="interest-tags">
+                        <span>Software Engineering</span>
+                        <span>Full-Stack Development</span>
+                        <span>Machine Learning</span>
+                        <span>Artificial Intelligence</span>
+                        <span>Embedded Systems</span>
+                        <span>Product Development</span>
+                    </div>
+
+                </section>
+
+                <section
+                    class="about-panel"
+                    id="education"
+                    role="tabpanel"
+                    aria-labelledby="tab-education"
+                    hidden
+                >
+
+                    <div class="education-item">
+
+                        <span class="micro muted">
+                            2026 — PRESENT
+                        </span>
+
+                        <h3>
+                            M.Sc. Automotive Software Engineering
+                        </h3>
+
+                        <p>
+                            Technische Universität Chemnitz, Germany
+                        </p>
+
+                        <p>
+                            Graduate studies in software engineering,
+                            real-time systems, distributed systems,
+                            embedded software and intelligent systems.
+                        </p>
+
+                    </div>
+
+                    <div class="education-item">
+
+                        <span class="micro muted">
+                            2022 — 2025
+                        </span>
+
+                        <h3>
+                            Bachelor's in Computer Systems Engineering
+                        </h3>
+
+                        <p>University of Kairouan, Tunisia</p>
+
+                        <p>
+                            Specialization in Embedded Systems
+                            and Internet of Things.
+                        </p>
+
+                        <p>
+                            Academic background covering software
+                            development, computer networks,
+                            algorithms, databases, electronics
+                            and embedded systems.
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <section
+                    class="about-panel"
+                    id="skills"
+                    role="tabpanel"
+                    aria-labelledby="tab-skills"
+                    hidden
+                >
+
+                    <div class="skills-grid">
+
+                        <div class="skill-card">
+                            <span class="micro muted">01</span>
+
+                            <h3>Frontend Development</h3>
+
+                            <p>
+                                React, Next.js, TypeScript,
+                                JavaScript, HTML, CSS
+                            </p>
+                        </div>
+
+                        <div class="skill-card">
+                            <span class="micro muted">02</span>
+
+                            <h3>Backend Development</h3>
+
+                            <p>
+                                FastAPI, Node.js, Python, Go,
+                                MongoDB, REST APIs
+                            </p>
+                        </div>
+
+                        <div class="skill-card">
+                            <span class="micro muted">03</span>
+
+                            <h3>Mobile Development</h3>
+
+                            <p>
+                                React Native, Expo, TypeScript,
+                                Cross-platform Development
+                            </p>
+                        </div>
+
+                        <div class="skill-card">
+                            <span class="micro muted">04</span>
+
+                            <h3>Machine Learning & AI</h3>
+
+                            <p>
+                                Python, OpenCV, InsightFace,
+                                NumPy, Computer Vision,
+                                AI Integration
+                            </p>
+                        </div>
+
+                        <div class="skill-card">
+                            <span class="micro muted">05</span>
+
+                            <h3>Embedded Systems & IoT</h3>
+
+                            <p>
+                                C, C++, Arduino, Tinkercad,
+                                Real-Time Systems
+                            </p>
+                        </div>
+
+                        <div class="skill-card">
+                            <span class="micro muted">06</span>
+
+                            <h3>Software Engineering</h3>
+
+                            <p>
+                                Git, GitHub, GitLab, Jira,
+                                Scrum, UML, Software Testing
+                            </p>
+                        </div>
+
+                        <div class="skill-card">
+                            <span class="micro muted">07</span>
+
+                            <h3>UI/UX & Design</h3>
+
+                            <p>
+                                Figma, Responsive Design,
+                                Prototyping, Interface Design
+                            </p>
+                        </div>
+
+                        <div class="skill-card">
+                            <span class="micro muted">08</span>
+
+                            <h3>Browser Extensions</h3>
+
+                            <p>
+                                Chrome Extension APIs,
+                                Manifest V3, Service Workers,
+                                Content Scripts
+                            </p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <footer class="about-footer micro muted">
+                INDEPENDENT PORTFOLIO / 2026
+            </footer>
+
+        </div>
+
     </dialog>
-    <dialog class="zoom" id="zoom"><button class="close" aria-label="Close screenshot">×</button><img id="zoomImage"
-            alt=""></dialog>
+
+    <dialog class="zoom" id="zoom">
+
+        <button
+            class="close"
+            aria-label="Close screenshot"
+        >
+            ×
+        </button>
+
+        <img id="zoomImage" alt="">
+
+    </dialog>
+
     <script src="projects.js"></script>
     <script src="gallery.js"></script>
     <script src="animation.js"></script>
+    <script src="about.js"></script>
+
 </body>
 
 </html>

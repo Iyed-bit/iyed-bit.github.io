@@ -94,8 +94,7 @@ function show(j) {
 $('prev').onclick = () => show(index - 1);
 $('next').onclick = () => show(index + 1);
 $('mainImage').onclick = () => { $('zoomImage').src = $('mainImage').src; $('zoomImage').alt = $('mainImage').alt; $('zoom').showModal(); };
-$('aboutBtn').onclick = () => $('about').showModal();
-document.querySelectorAll('dialog').forEach(d => {
+document.querySelectorAll('dialog:not(#about)').forEach(d => {
     d.querySelector('.close').onclick = () => d.close();
     d.addEventListener('click', e => {
         if (e.target === d)
