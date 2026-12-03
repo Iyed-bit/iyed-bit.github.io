@@ -43,11 +43,12 @@ function select(i) {
     $('breadcrumb').textContent = 'Archive / ' + p.group;
     $('category').textContent = p.category;
     $('title').textContent = p.name;
-    $('stamp').textContent = 'FILE ' + pad(i + 1) + ' / 06';
+    $('stamp').textContent =
+        'FILE ' + pad(i + 1) + ' / ' + pad(projects.length);
     $('description').textContent = p.description;
     $('medium').textContent = p.medium;
     $('tools').textContent = p.tools;
-    $('collection').textContent = p.group;
+    $('collection').textContent = p.collection || p.group;
     $('projectLink').hidden = !p.url;
     if (p.url) {
         $('projectLink').href = p.url;
