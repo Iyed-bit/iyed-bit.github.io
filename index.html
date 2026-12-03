@@ -1,10 +1,9 @@
-
 <!doctype html>
 <html lang="en">
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
     <title>Iyed Ben Romdhane — Work archive</title>
 
@@ -13,10 +12,10 @@
 
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-    >
+        rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css?v=2">
 </head>
 
 <body>
@@ -28,11 +27,7 @@
         <nav>
             <a href="#home">iyed-bit / personal space</a>
 
-            <a
-                href="https://github.com/Iyed-bit"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
+            <a href="https://github.com/Iyed-bit" target="_blank" rel="noopener noreferrer">
                 GitHub ↗
             </a>
         </nav>
@@ -71,16 +66,8 @@
 
             <div class="identity">
 
-                <button
-                    class="profile-button"
-                    id="profileBtn"
-                    aria-label="About me"
-                >
-                    <img
-                        src="images/face.png"
-                        class="profile-picture"
-                        alt="Iyed Ben Romdhane"
-                    >
+                <button class="profile-button" id="profileBtn" aria-label="About me">
+                    <img src="images/face.png" class="profile-picture" alt="Iyed Ben Romdhane">
                 </button>
 
                 <div>
@@ -98,11 +85,7 @@
                 <span>06 files</span>
             </div>
 
-            <nav
-                class="entries"
-                id="entries"
-                aria-label="Projects"
-            ></nav>
+            <nav class="entries" id="entries" aria-label="Projects"></nav>
 
             <button class="sidebar-about" id="aboutBtn">
                 <span>About me</span>
@@ -128,13 +111,7 @@
                 <div class="heading-actions">
                     <div class="stamp" id="stamp"></div>
 
-                    <a
-                        class="project-link"
-                        id="projectLink"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        hidden
-                    >
+                    <a class="project-link" id="projectLink" target="_blank" rel="noopener noreferrer" hidden>
                         Open project ↗
                     </a>
                 </div>
@@ -150,34 +127,19 @@
 
                 <img id="mainImage" hidden alt="">
 
-                <button
-                    class="stage-control prev"
-                    id="prev"
-                    aria-label="Previous screenshot"
-                >
+                <button class="stage-control prev" id="prev" aria-label="Previous screenshot">
                     ←
                 </button>
 
-                <button
-                    class="stage-control next"
-                    id="next"
-                    aria-label="Next screenshot"
-                >
+                <button class="stage-control next" id="next" aria-label="Next screenshot">
                     →
                 </button>
 
-                <span
-                    class="stage-label micro"
-                    id="shotLabel"
-                ></span>
+                <span class="stage-label micro" id="shotLabel"></span>
 
             </div>
 
-            <div
-                class="filmbar"
-                id="filmbar"
-                aria-label="Screenshot selection"
-            ></div>
+            <div class="filmbar" id="filmbar" aria-label="Screenshot selection"></div>
 
             <div class="notes">
 
@@ -206,11 +168,7 @@
 
     </div>
 
-    <dialog
-        class="about"
-        id="about"
-        aria-labelledby="aboutTitle"
-    >
+    <dialog class="about" id="about" aria-labelledby="aboutTitle">
 
         <div class="about-container">
 
@@ -220,10 +178,7 @@
                     ARCHIVE / BEHIND THE WORK
                 </span>
 
-                <button
-                    class="close"
-                    aria-label="Close about"
-                >
+                <button class="close" aria-label="Close about">
                     ×
                 </button>
 
@@ -235,11 +190,7 @@
 
                     <div class="portrait-container">
 
-                        <img
-                            src="images/body.jpg"
-                            alt="Iyed Ben Romdhane"
-                            class="full-body-picture"
-                        >
+                        <img src="images/body.jpg" alt="Iyed Ben Romdhane" class="full-body-picture">
 
                     </div>
 
@@ -284,11 +235,7 @@
 
                     <div class="about-links">
 
-                        <a
-                            href="https://github.com/Iyed-bit"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
+                        <a href="https://github.com/Iyed-bit" target="_blank" rel="noopener noreferrer">
                             GitHub ↗
                         </a>
 
@@ -298,42 +245,20 @@
 
             </div>
 
-            <div
-                class="about-tabs"
-                role="tablist"
-                aria-label="About me sections"
-            >
+            <div class="about-tabs" role="tablist" aria-label="About me sections">
 
-                <button
-                    class="about-tab active"
-                    id="tab-background"
-                    data-tab="background"
-                    role="tab"
-                    aria-selected="true"
-                    aria-controls="background"
-                >
+                <button class="about-tab active" id="tab-background" data-tab="background" role="tab"
+                    aria-selected="true" aria-controls="background">
                     01 / Background
                 </button>
 
-                <button
-                    class="about-tab"
-                    id="tab-education"
-                    data-tab="education"
-                    role="tab"
-                    aria-selected="false"
-                    aria-controls="education"
-                >
+                <button class="about-tab" id="tab-education" data-tab="education" role="tab" aria-selected="false"
+                    aria-controls="education">
                     02 / Education
                 </button>
 
-                <button
-                    class="about-tab"
-                    id="tab-skills"
-                    data-tab="skills"
-                    role="tab"
-                    aria-selected="false"
-                    aria-controls="skills"
-                >
+                <button class="about-tab" id="tab-skills" data-tab="skills" role="tab" aria-selected="false"
+                    aria-controls="skills">
                     03 / Technical skills
                 </button>
 
@@ -341,12 +266,7 @@
 
             <div class="about-content">
 
-                <section
-                    class="about-panel"
-                    id="background"
-                    role="tabpanel"
-                    aria-labelledby="tab-background"
-                >
+                <section class="about-panel" id="background" role="tabpanel" aria-labelledby="tab-background">
 
                     <h3>Curiosity drives my work.</h3>
 
@@ -384,13 +304,7 @@
 
                 </section>
 
-                <section
-                    class="about-panel"
-                    id="education"
-                    role="tabpanel"
-                    aria-labelledby="tab-education"
-                    hidden
-                >
+                <section class="about-panel" id="education" role="tabpanel" aria-labelledby="tab-education" hidden>
 
                     <div class="education-item">
 
@@ -421,10 +335,10 @@
                         </span>
 
                         <h3>
-                            Bachelor's in Computer Systems Engineering
+                            Bachelor's in Computer Engineering
                         </h3>
 
-                        <p>University of Kairouan, Tunisia</p>
+                        <p>ISMAI, Tunisia</p>
 
                         <p>
                             Specialization in Embedded Systems
@@ -442,13 +356,7 @@
 
                 </section>
 
-                <section
-                    class="about-panel"
-                    id="skills"
-                    role="tabpanel"
-                    aria-labelledby="tab-skills"
-                    hidden
-                >
+                <section class="about-panel" id="skills" role="tabpanel" aria-labelledby="tab-skills" hidden>
 
                     <div class="skills-grid">
 
@@ -470,7 +378,7 @@
 
                             <p>
                                 FastAPI, Node.js, Python, Go,
-                                MongoDB, REST APIs
+                                MongoDB, PostgreSQL, REST APIs
                             </p>
                         </div>
 
@@ -558,10 +466,7 @@
 
     <dialog class="zoom" id="zoom">
 
-        <button
-            class="close"
-            aria-label="Close screenshot"
-        >
+        <button class="close" aria-label="Close screenshot">
             ×
         </button>
 
@@ -570,9 +475,10 @@
     </dialog>
 
     <script src="projects.js"></script>
-    <script src="gallery.js"></script>
+    <script src="gallery.js?v=2"></script>
     <script src="animation.js"></script>
     <script src="about.js"></script>
+    <script src="mobile.js?v=2"></script>
 
 </body>
 
