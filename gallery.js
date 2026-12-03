@@ -1,3 +1,4 @@
+const imageCache = new Map();
 const $ = id => document.getElementById(id);
 let current = 0, index = 0, request = 0;
 const pad = n => String(n).padStart(2, '0');
@@ -69,29 +70,92 @@ function select(i) {
     $('filmbar').append(count);
     show(0);
 }
+
+
 function show(j) {
     const p = projects[current];
+
     index = (j + p.images.length) % p.images.length;
-    const s = p.images[index], token = ++request;
+
+    const s = p.images[index];
+    const token = ++request;
     const main = $('mainImage');
-    main.hidden = true;
-    $('empty').hidden = false;
-    $('missing').textContent = s.src;
+    const empty = $('empty');
+
     $('shotLabel').textContent = s.label;
-    $('counter').textContent = pad(index + 1) + ' / ' + pad(p.images.length);
-    document.querySelectorAll('.thumb').forEach((b, k) => { b.classList.toggle('active', k === index); b.setAttribute('aria-pressed', String(k === index)); });
-    $('prev').disabled = $('next').disabled = p.images.length < 2;
-    const im = new Image();
-    im.onload = () => {
-        if (token !== request)
-            return;
+
+    $('counter').textContent =
+        pad(index + 1) + ' / ' + pad(p.images.length);
+
+    document.querySelectorAll('.thumb').forEach((b, k) => {
+        b.classList.toggle('active', k === index);
+        b.setAttribute('aria-pressed', String(k === index));
+    });
+
+    $('prev').disabled = $('next').disabled =
+        p.images.length < 2;
+
+    function displayImage() {
+        if (token !== request) return;
+
         main.src = s.src;
         main.alt = s.label;
         main.hidden = false;
-        $('empty').hidden = true;
+        empty.hidden = true;
+    }
+
+    // Display previously loaded images immediately.
+    if (imageCache.has(s.src)) {
+        displayImage();
+        return;
+    }
+
+    empty.hidden = true;
+
+    // Only show the loading message if necessary.
+    const loadingTimer = setTimeout(() => {
+        if (token !== request) return;
+
+        main.hidden = true;
+        empty.hidden = false;
+
+        empty.querySelector('strong').textContent =
+            'Loading preview...';
+
+        $('missing').textContent = '';
+    }, 150);
+
+    const im = new Image();
+
+    im.onload = () => {
+        clearTimeout(loadingTimer);
+
+        imageCache.set(s.src, im);
+
+        displayImage();
     };
+
+    im.onerror = () => {
+    console.error('Failed to load image:', im.src);
+
+    clearTimeout(loadingTimer);
+
+    if (token !== request) return;
+
+    main.hidden = true;
+    empty.hidden = false;
+
+    empty.querySelector('strong').textContent =
+        'Preview unavailable';
+
+    $('missing').textContent =
+        'This screenshot could not be loaded.';
+};
+
     im.src = s.src;
 }
+
+
 $('prev').onclick = () => show(index - 1);
 $('next').onclick = () => show(index + 1);
 $('mainImage').onclick = () => { $('zoomImage').src = $('mainImage').src; $('zoomImage').alt = $('mainImage').alt; $('zoom').showModal(); };
