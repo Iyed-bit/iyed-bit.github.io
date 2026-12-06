@@ -77,15 +77,15 @@ const projects = [
     {
         id: 'teacher',
         group: 'Other work',
-        name: 'Teacher AI',
+        name: 'Teacher Ai',
         category: 'Learning tools',
         medium: 'Web application',
         tools: 'JavaScript, AI integration',
         description: 'A full-stack AI-powered learning platform built with Node.js and JavaScript. Integrates Ollama for local AI inference, enabling a private learning environment with document summarization, quiz generation, flashcards and study tools.',
         url: 'https://github.com/Iyed-bit/TeacherAI',
         images: [
-            shot('teacher-ai/teacher-ai-1.png', 'Teacher AI Light Mode'),
-            shot('teacher-ai/teacher-ai-2.png', 'Teacher AI Dark mode'),
+            shot('teacher-ai/teacher-ai-1.png', 'Teacher Ai Light Mode'),
+            shot('teacher-ai/teacher-ai-2.png', 'Teacher Ai Dark mode'),
             shot('teacher-ai/teacher-ai-3.png', 'Question'),
             shot('teacher-ai/teacher-ai-4.png', 'Summarizer Text Extraction'),
             shot('teacher-ai/teacher-ai-5.png', 'Summary'),
