@@ -83,7 +83,7 @@ const projects = [
         tools: 'JavaScript, AI integration',
         description: 'A full-stack AI-powered learning platform built with Node.js and JavaScript. Integrates Ollama for local AI inference, enabling a private learning environment with document summarization, quiz generation, flashcards and study tools.',
         url: 'https://github.com/Iyed-bit/TeacherAI',
-        images: [
+        images: [shot('teacher-ai/teacher-ai-login.png', 'Login/Registration Page'),
             shot('teacher-ai/teacher-ai-1.png', 'Teacher Ai Light Mode'),
             shot('teacher-ai/teacher-ai-2.png', 'Teacher Ai Dark mode'),
             shot('teacher-ai/teacher-ai-3.png', 'Question'),
