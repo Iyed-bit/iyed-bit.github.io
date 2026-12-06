@@ -109,6 +109,12 @@ button {
     color: #686a60
 }
 
+.project-label {
+    margin: 12px 8px 4px;
+    color: #f2f0f6;
+    font: 10px var(--mono)
+}
+
 .entry {
     display: grid;
     grid-template-columns: 29px 1fr 16px;
@@ -364,7 +370,8 @@ button {
     font-size: 17px;
     line-height: 1.55;
     max-width: 580px;
-    margin: 9px 0
+    margin: 9px 0;
+    white-space: pre-line
 }
 
 .spec {

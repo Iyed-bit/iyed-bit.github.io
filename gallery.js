@@ -8,8 +8,16 @@ projects.forEach((p, i) => {
         group = p.group;
         const g = document.createElement('div');
         g.className = 'group';
-        g.textContent = group === 'NerdyBee' ? '01 — NerdyBee / collection' : '02 — Other work';
+        g.textContent = group === 'Professional experience'
+            ? '01 — Professional experience'
+            : '02 — Personal projects';
         $('entries').append(g);
+        if (group === 'Professional experience') {
+            const project = document.createElement('div');
+            project.className = 'project-label';
+            project.textContent = 'Nerdy Bee';
+            $('entries').append(project);
+        }
     }
     const b = document.createElement('button');
     b.className = 'entry';
