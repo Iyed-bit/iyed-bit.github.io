@@ -20,6 +20,17 @@
         dialog.scrollTop = 0;
     }
 
+    function openContact() {
+        openAbout();
+
+        requestAnimationFrame(() => {
+            document.getElementById('contact')?.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        });
+    }
+
     function closeAbout() {
         if (!dialog.open) return;
         if (dialog.classList.contains('closing')) return;
@@ -34,6 +45,22 @@
 
     triggers.forEach(button => {
         button?.addEventListener('click', openAbout);
+    });
+
+    document.getElementById('contactBtn')?.addEventListener('click', openContact);
+
+    const contactForm = document.getElementById('contactForm');
+    contactForm?.addEventListener('submit', event => {
+        event.preventDefault();
+
+        const data = new FormData(contactForm);
+        const name = String(data.get('name') || '').trim();
+        const email = String(data.get('email') || '').trim();
+        const message = String(data.get('message') || '').trim();
+        const subject = encodeURIComponent(`Portfolio message from ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+
+        window.location.href = `mailto:iyedbr123456@gmail.com?subject=${subject}&body=${body}`;
     });
 
     closeButton.addEventListener('click', closeAbout);

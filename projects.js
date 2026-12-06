@@ -11,7 +11,7 @@ const projects = [
         tools: 'React Native, Expo, TypeScript, Go',
         description: `An AI-powered mobile learning assistant built with React Native, Expo, TypeScript and Go.
 Features OCR-based question solving through camera and gallery inputs, interactive AI conversations, grammar and writing tools, flashcard decks, conversation history, configurable study modes and multilingual support.
-Also includes account and language settin   gs, onboarding, feedback and customizable AI preferences, among other capabilities.`,
+Also includes account and language settings, onboarding, feedback and customizable AI preferences, among other capabilities.`,
         url: 'https://play.google.com/store/apps/details?id=com.nerdybee&hl=en',
         images: [
             shot('nerdybee/mobile/nerdybee-mobile-1.png', 'Login'),
